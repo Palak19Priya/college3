@@ -1,0 +1,38 @@
+{
+  "id": "college_003",
+  "name": "Royal College of Technology and Management",
+  "location": {
+    "city": "Pune",
+    "state": "Maharashtra"
+  },
+  "established": 2010,
+  "type": "Private",
+  "affiliation": "AICTE, NBA",
+  "courses": [
+    {
+      "name": "Artificial Intelligence and Machine Learning",
+      "duration": "4 years",
+      "fees": 150000,
+      "seats": 60
+    },
+    {
+      "name": "Computer Science and Business Systems",
+      "duration": "4 years",
+      "fees": 140000,
+      "seats": 60
+    },
+    {
+      "name": "Cyber Security",
+      "duration": "4 years",
+      "fees": 145000,
+      "seats": 30
+    }
+  ],
+  "rating": 4.5,
+  "contact": {
+    "phone": "+91-9123456789",
+    "email": "admissions@rctm.edu.in",
+    "website": "https://rctm-demo.netlify.app"
+  },
+  "lastUpdated": "2026-01-28"
+}

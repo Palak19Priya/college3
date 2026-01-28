@@ -2,8 +2,8 @@
   "id": "college_003",
   "name": "Royal College of Technology and Management",
   "location": {
-    "city": "Pune",
-    "state": "Maharashtra"
+    "city": "Patna",
+    "state": "Bihar"
   },
   "established": 2010,
   "type": "Private",
@@ -32,7 +32,8 @@
   "contact": {
     "phone": "+91-9123456789",
     "email": "admissions@rctm.edu.in",
-    "website": "https://rctm-demo.netlify.app"
+    "website": "https://college3.vercel.app"
   },
   "lastUpdated": "2026-01-28"
+
 }
